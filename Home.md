@@ -1,6 +1,8 @@
 # fortnite-api-io
 Welcome to the fortnite-api-io wiki!
 
+This page documents the FortniteAPI class and the available methods to query the API!
+
 ## Classes
 
 <dl>
