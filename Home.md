@@ -273,3 +273,50 @@ Get the Fortnite server status
 
 **Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
 <a name="fetch"></a>
+
+<a name="ForniteAPI+listCurrentGameModes"></a>
+### forniteAPI.listCurrentGameModes()
+listCurrentGameModes()
+List the current game modes
+
+**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+<a name="ForniteAPI+getAccountIdByUsername"></a>
+
+### forniteAPI.getAccountIdByUsername(username, [options])
+getAccountIdByUsername()
+Get an account ID using a player name
+
+**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| username | <code>String</code> |  |  |
+| [options] | <code>Object</code> |  |  |
+| [options.strict] | <code>Boolean</code> | <code>true</code> | When false will return other results for similar names |
+| [options.platform] | <code>Boolean</code> | <code>&quot;&quot;</code> | Search for accounts not linked to an epic account: xbl or psn |
+
+<a name="ForniteAPI+getUserById"></a>
+
+### forniteAPI.getUserById(id)
+getUserById()
+Get a user account name by their Fortnite ID
+
+**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+
+| Param | Type |
+| --- | --- |
+| id | <code>String</code> | 
+
+<a name="ForniteAPI+listUsersById"></a>
+
+### forniteAPI.listUsersById([ids])
+listUsersById()
+List user accounts by a list of ids
+
+**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+
+| Param | Type | Default |
+| --- | --- | --- |
+| [ids] | <code>Array.&lt;String&gt;</code> | <code>[]</code> | 
+
+<a name="fetch"></a>
