@@ -68,7 +68,7 @@ Use node-fetch to query API
 
 <a name="FortniteAPI+listItems"></a>
 
-### forntiteAPI.listItems([options])
+### fortniteAPI.listItems([options])
 listItems()
 List all cosmetic items: skins, backpacks, emotes, pickaxes, sprays, etc.
 
@@ -264,10 +264,10 @@ List all the season dates and patch versions associated.
 listCurrentPOI()
 Get the current games points of interest
 
-**Kind**: instance method of [<code>FortniteAPI</code>](#ForntiteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 <a name="FortniteAPI+getStatus"></a>
 
-### forntiteAPI.getStatus()
+### fortniteAPI.getStatus()
 getStatus()
 Get the Fortnite server status
 
