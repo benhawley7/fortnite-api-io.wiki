@@ -6,43 +6,43 @@ This page documents the FortniteAPI class and the available methods to query the
 ## Classes
 
 <dl>
-<dt><a href="#ForniteAPI">ForniteAPI</a></dt>
+<dt><a href="#FortniteAPI">FortniteAPI</a></dt>
 <dd><p>Fortnite API Class</p>
 </dd>
 </dl>
 
-<a name="ForniteAPI"></a>
+<a name="FortniteAPI"></a>
 
-## ForniteAPI
+## FortniteAPI
 Fortnite API Class
 
 **Kind**: global class  
 
-* [ForniteAPI](#ForniteAPI)
-    * [new ForniteAPI(credentials, [config])](#new_ForniteAPI_new)
-    * [.request(uri, [options])](#ForniteAPI+request)
-    * [.listItems([options])](#ForniteAPI+listItems)
-    * [.listChallenges([season], [options])](#ForniteAPI+listChallenges)
-    * [.listUpcomingItems([options])](#ForniteAPI+listUpcomingItems)
-    * [.getItemDetails(itemId, [options])](#ForniteAPI+getItemDetails)
-    * [.getDailyShop([options])](#ForniteAPI+getDailyShop)
-    * [.getShopVotingOptions()](#ForniteAPI+getShopVotingOptions)
-    * [.searchAccountId(username, [options])](#ForniteAPI+searchAccountId)
-    * [.getGlobalPlayerStats(accountId)](#ForniteAPI+getGlobalPlayerStats)
-    * [.getPlayerRecentMatches(accountId)](#ForniteAPI+getPlayerRecentMatches)
-    * [.getNews([mode], [options])](#ForniteAPI+getNews)
-    * [.getBattlepassRewards([season], [options])](#ForniteAPI+getBattlepassRewards)
-    * [.getAchievements([options])](#ForniteAPI+getAchievements)
-    * [.getTournaments()](#ForniteAPI+getTournaments)
-    * [.getTournamentSessionDetails(windowId, [page])](#ForniteAPI+getTournamentSessionDetails)
-    * [.listPreviousMaps()](#ForniteAPI+listPreviousMaps)
-    * [.listPreviousSeasons()](#ForniteAPI+listPreviousSeasons)
-    * [.listCurrentPOI()](#ForniteAPI+listCurrentPOI)
-    * [.getStatus()](#ForniteAPI+getStatus)
+* [FortniteAPI](#FortniteAPI)
+    * [new FortniteAPI(credentials, [config])](#new_FortniteAPI_new)
+    * [.request(uri, [options])](#FortniteAPI+request)
+    * [.listItems([options])](#FortniteAPI+listItems)
+    * [.listChallenges([season], [options])](#FortniteAPI+listChallenges)
+    * [.listUpcomingItems([options])](#FortniteAPI+listUpcomingItems)
+    * [.getItemDetails(itemId, [options])](#FortniteAPI+getItemDetails)
+    * [.getDailyShop([options])](#FortniteAPI+getDailyShop)
+    * [.getShopVotingOptions()](#FortniteAPI+getShopVotingOptions)
+    * [.searchAccountId(username, [options])](#FortniteAPI+searchAccountId)
+    * [.getGlobalPlayerStats(accountId)](#FortniteAPI+getGlobalPlayerStats)
+    * [.getPlayerRecentMatches(accountId)](#FortniteAPI+getPlayerRecentMatches)
+    * [.getNews([mode], [options])](#FortniteAPI+getNews)
+    * [.getBattlepassRewards([season], [options])](#FortniteAPI+getBattlepassRewards)
+    * [.getAchievements([options])](#FortniteAPI+getAchievements)
+    * [.getTournaments()](#FortniteAPI+getTournaments)
+    * [.getTournamentSessionDetails(windowId, [page])](#FortniteAPI+getTournamentSessionDetails)
+    * [.listPreviousMaps()](#FortniteAPI+listPreviousMaps)
+    * [.listPreviousSeasons()](#FortniteAPI+listPreviousSeasons)
+    * [.listCurrentPOI()](#FortniteAPI+listCurrentPOI)
+    * [.getStatus()](#FortniteAPI+getStatus)
 
-<a name="new_ForniteAPI_new"></a>
+<a name="new_FortniteAPI_new"></a>
 
-### new ForniteAPI(credentials, [config])
+### new FortniteAPI(credentials, [config])
 constructor()
 
 
@@ -52,13 +52,13 @@ constructor()
 | [config] | <code>\*</code> | 
 | [config.defaultLanguage] | <code>String</code> | 
 
-<a name="ForniteAPI+request"></a>
+<a name="FortniteAPI+request"></a>
 
-### forniteAPI.request(uri, [options])
+### fortniteAPI.request(uri, [options])
 request()
 Use node-fetch to query API
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
@@ -66,28 +66,28 @@ Use node-fetch to query API
 | [options] | <code>Object</code> | 
 | [options.method] | <code>String</code> | 
 
-<a name="ForniteAPI+listItems"></a>
+<a name="FortniteAPI+listItems"></a>
 
-### forniteAPI.listItems([options])
+### forntiteAPI.listItems([options])
 listItems()
 List all cosmetic items: skins, backpacks, emotes, pickaxes, sprays, etc.
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
 | [options] | <code>Object</code> | 
 | [options.lang] | <code>String</code> | 
 
-<a name="ForniteAPI+listChallenges"></a>
+<a name="FortniteAPI+listChallenges"></a>
 
-### forniteAPI.listChallenges([season], [options])
+### fortniteAPI.listChallenges([season], [options])
 listChallenges()
 List all challenges as well as rewards (xp, stars, cosmetics).
 Weekly challenges/missions are available for each season under .weekly
 Limited time missions are available under .limited_time
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type | Default |
 | --- | --- | --- |
@@ -95,27 +95,27 @@ Limited time missions are available under .limited_time
 | [options] | <code>Object</code> |  | 
 | [options.lang] | <code>String</code> |  | 
 
-<a name="ForniteAPI+listUpcomingItems"></a>
+<a name="FortniteAPI+listUpcomingItems"></a>
 
-### forniteAPI.listUpcomingItems([options])
+### fortniteAPI.listUpcomingItems([options])
 listUpcomingItems()
 List upcoming cosmetic items: skins, backpacks, emotes, pickaxes.
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
 | [options] | <code>Object</code> | 
 | [options.lang] | <code>String</code> | 
 
-<a name="ForniteAPI+getItemDetails"></a>
+<a name="FortniteAPI+getItemDetails"></a>
 
-### forniteAPI.getItemDetails(itemId, [options])
+### fortniteAPI.getItemDetails(itemId, [options])
 getItemDetails()
 Get all available details about an item.
 The ID can be found from the full list of items.
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
@@ -123,73 +123,73 @@ The ID can be found from the full list of items.
 | [options] | <code>Object</code> | 
 | [options.lang] | <code>String</code> | 
 
-<a name="ForniteAPI+getDailyShop"></a>
+<a name="FortniteAPI+getDailyShop"></a>
 
-### forniteAPI.getDailyShop([options])
+### fortniteAPI.getDailyShop([options])
 getDailyShop()
 List all items currently in the shop
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
 | [options] | <code>Object</code> | 
 | [options.lang] | <code>String</code> | 
 
-<a name="ForniteAPI+getShopVotingOptions"></a>
+<a name="FortniteAPI+getShopVotingOptions"></a>
 
-### forniteAPI.getShopVotingOptions()
+### fortniteAPI.getShopVotingOptions()
 getShopVotingOptions()
 Get options to vote for the next community shop item
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
-<a name="ForniteAPI+searchAccountId"></a>
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+<a name="FortniteAPI+searchAccountId"></a>
 
-### forniteAPI.searchAccountId(username, [options])
+### fortniteAPI.searchAccountId(username, [options])
 searchAccountId()
 Search an account ID using a player name
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | username | <code>String</code> |  |  |
 | [options] | <code>Object</code> |  |  |
 | [options.strict] | <code>Boolean</code> | <code>true</code> | When false will return other results for similar names |
-| [options.platform] | <code>Boolean</code> | <code>&quot;&quot;</code> | Search for accounts not linked to an epic account: xbl or psn |
+| [options.platform] | <code>String</code> | <code>&quot;&quot;</code> | Search for accounts not linked to an epic account: xbl or psn |
 
-<a name="ForniteAPI+getGlobalPlayerStats"></a>
+<a name="FortniteAPI+getGlobalPlayerStats"></a>
 
-### forniteAPI.getGlobalPlayerStats(accountId)
+### fortniteAPI.getGlobalPlayerStats(accountId)
 getGlobalPlayerStats()
 Get player stats, with a breakdown per platform used (mouse & keyboard, gamepad, touch)
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
 | accountId | <code>String</code> | 
 
-<a name="ForniteAPI+getPlayerRecentMatches"></a>
+<a name="FortniteAPI+getPlayerRecentMatches"></a>
 
-### forniteAPI.getPlayerRecentMatches(accountId)
+### fortniteAPI.getPlayerRecentMatches(accountId)
 getPlayerRecentMatches()
 List the last 25 games for a player. Some games can be grouped.
 If it's the first time you search this user, the matches list will be empty.
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
 | accountId | <code>String</code> | 
 
-<a name="ForniteAPI+getNews"></a>
+<a name="FortniteAPI+getNews"></a>
 
-### forniteAPI.getNews([mode], [options])
+### fortniteAPI.getNews([mode], [options])
 getNews()
 Lists the current news in Fortnite Battle Royale or Save The World
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -197,13 +197,13 @@ Lists the current news in Fortnite Battle Royale or Save The World
 | [options] | <code>Object</code> |  |  |
 | [options.lang] | <code>String</code> |  |  |
 
-<a name="ForniteAPI+getBattlepassRewards"></a>
+<a name="FortniteAPI+getBattlepassRewards"></a>
 
-### forniteAPI.getBattlepassRewards([season], [options])
+### fortniteAPI.getBattlepassRewards([season], [options])
 getBattlepassRewards()
 Get the list of rewards given in the Battle Pass for each season
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type | Default |
 | --- | --- | --- |
@@ -211,109 +211,109 @@ Get the list of rewards given in the Battle Pass for each season
 | [options] | <code>Object</code> |  | 
 | [options.lang] | <code>String</code> |  | 
 
-<a name="ForniteAPI+getAchievements"></a>
+<a name="FortniteAPI+getAchievements"></a>
 
-### forniteAPI.getAchievements([options])
+### fortniteAPI.getAchievements([options])
 getAchievements()
 Get the list of achievements
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
 | [options] | <code>Object</code> | 
 | [options.lang] | <code>String</code> | 
 
-<a name="ForniteAPI+getTournaments"></a>
+<a name="FortniteAPI+getTournaments"></a>
 
-### forniteAPI.getTournaments()
+### fortniteAPI.getTournaments()
 getTournaments
 Get the list of tournaments (beta)
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
-<a name="ForniteAPI+getTournamentSessionDetails"></a>
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+<a name="FortniteAPI+getTournamentSessionDetails"></a>
 
-### forniteAPI.getTournamentSessionDetails(windowId, [page])
+### fortniteAPI.getTournamentSessionDetails(windowId, [page])
 getTournamentSessionDetails()
 Get a tournament session details: rules, payout, results (beta)
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type | Default |
 | --- | --- | --- |
 | windowId | <code>String</code> |  | 
 | [page] | <code>Integer</code> | <code>0</code> | 
 
-<a name="ForniteAPI+listPreviousMaps"></a>
+<a name="FortniteAPI+listPreviousMaps"></a>
 
-### forniteAPI.listPreviousMaps()
+### fortniteAPI.listPreviousMaps()
 listPreviousMaps()
 Get the list of links to the different maps
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
-<a name="ForniteAPI+listPreviousSeasons"></a>
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+<a name="FortniteAPI+listPreviousSeasons"></a>
 
-### forniteAPI.listPreviousSeasons()
+### fortniteAPI.listPreviousSeasons()
 listPreviousSeasons()
 List all the season dates and patch versions associated.
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
-<a name="ForniteAPI+listCurrentPOI"></a>
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+<a name="FortniteAPI+listCurrentPOI"></a>
 
-### forniteAPI.listCurrentPOI()
+### fortniteAPI.listCurrentPOI()
 listCurrentPOI()
 Get the current games points of interest
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
-<a name="ForniteAPI+getStatus"></a>
+**Kind**: instance method of [<code>FortniteAPI</code>](#ForntiteAPI)  
+<a name="FortniteAPI+getStatus"></a>
 
-### forniteAPI.getStatus()
+### forntiteAPI.getStatus()
 getStatus()
 Get the Fortnite server status
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 <a name="fetch"></a>
 
-<a name="ForniteAPI+listCurrentGameModes"></a>
-### forniteAPI.listCurrentGameModes()
+<a name="FortniteAPI+listCurrentGameModes"></a>
+### fortniteAPI.listCurrentGameModes()
 listCurrentGameModes()
 List the current game modes
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
-<a name="ForniteAPI+getAccountIdByUsername"></a>
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+<a name="FortniteAPI+getAccountIdByUsername"></a>
 
-### forniteAPI.getAccountIdByUsername(username, [options])
+### fortniteAPI.getAccountIdByUsername(username, [options])
 getAccountIdByUsername()
 Get an account ID using a player name
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | username | <code>String</code> |  |  |
 | [options] | <code>Object</code> |  |  |
 | [options.strict] | <code>Boolean</code> | <code>true</code> | When false will return other results for similar names |
-| [options.platform] | <code>Boolean</code> | <code>&quot;&quot;</code> | Search for accounts not linked to an epic account: xbl or psn |
+| [options.platform] | <code>String</code> | <code>&quot;&quot;</code> | Search for accounts not linked to an epic account: xbl or psn |
 
-<a name="ForniteAPI+getUserById"></a>
+<a name="FortniteAPI+getUserById"></a>
 
-### forniteAPI.getUserById(id)
+### fortniteAPI.getUserById(id)
 getUserById()
 Get a user account name by their Fortnite ID
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type |
 | --- | --- |
 | id | <code>String</code> | 
 
-<a name="ForniteAPI+listUsersById"></a>
+<a name="FortniteAPI+listUsersById"></a>
 
-### forniteAPI.listUsersById([ids])
+### fortniteAPI.listUsersById([ids])
 listUsersById()
 List user accounts by a list of ids
 
-**Kind**: instance method of [<code>ForniteAPI</code>](#ForniteAPI)  
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 
 | Param | Type | Default |
 | --- | --- | --- |
