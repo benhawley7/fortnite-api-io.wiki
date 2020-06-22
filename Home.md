@@ -11,6 +11,15 @@ This page documents the FortniteAPI class and the available methods to query the
 </dd>
 </dl>
 
+## Constants
+
+<dl>
+<dt><a href="#fetch">fetch</a></dt>
+<dd><p>fortnite-api.js
+Class to make requests to API</p>
+</dd>
+</dl>
+
 <a name="FortniteAPI"></a>
 
 ## FortniteAPI
@@ -20,25 +29,32 @@ Fortnite API Class
 
 * [FortniteAPI](#FortniteAPI)
     * [new FortniteAPI(credentials, [config])](#new_FortniteAPI_new)
-    * [.request(uri, [options])](#FortniteAPI+request)
-    * [.listItems([options])](#FortniteAPI+listItems)
-    * [.listChallenges([season], [options])](#FortniteAPI+listChallenges)
-    * [.listUpcomingItems([options])](#FortniteAPI+listUpcomingItems)
-    * [.getItemDetails(itemId, [options])](#FortniteAPI+getItemDetails)
-    * [.getDailyShop([options])](#FortniteAPI+getDailyShop)
-    * [.getShopVotingOptions()](#FortniteAPI+getShopVotingOptions)
-    * [.searchAccountId(username, [options])](#FortniteAPI+searchAccountId)
-    * [.getGlobalPlayerStats(accountId)](#FortniteAPI+getGlobalPlayerStats)
-    * [.getPlayerRecentMatches(accountId)](#FortniteAPI+getPlayerRecentMatches)
-    * [.getNews([mode], [options])](#FortniteAPI+getNews)
-    * [.getBattlepassRewards([season], [options])](#FortniteAPI+getBattlepassRewards)
-    * [.getAchievements([options])](#FortniteAPI+getAchievements)
-    * [.getTournaments()](#FortniteAPI+getTournaments)
-    * [.getTournamentSessionDetails(windowId, [page])](#FortniteAPI+getTournamentSessionDetails)
-    * [.listPreviousMaps()](#FortniteAPI+listPreviousMaps)
-    * [.listPreviousSeasons()](#FortniteAPI+listPreviousSeasons)
-    * [.listCurrentPOI()](#FortniteAPI+listCurrentPOI)
-    * [.getStatus()](#FortniteAPI+getStatus)
+    * [.request(uri, [options])](#FortniteAPI+request) ⇒ <code>Promise</code>
+    * [.listItems([options])](#FortniteAPI+listItems) ⇒ <code>Promise</code>
+    * [.listChallenges([season], [options])](#FortniteAPI+listChallenges) ⇒ <code>Promise</code>
+    * [.listUpcomingItems([options])](#FortniteAPI+listUpcomingItems) ⇒ <code>Promise</code>
+    * [.getItemDetails(itemId, [options])](#FortniteAPI+getItemDetails) ⇒ <code>Promise</code>
+    * [.getDailyShop([options])](#FortniteAPI+getDailyShop) ⇒ <code>Promise</code>
+    * [.getShopVotingOptions()](#FortniteAPI+getShopVotingOptions) ⇒ <code>Promise</code>
+    * ~~[.searchAccountId(username, [options])](#FortniteAPI+searchAccountId) ⇒ <code>Promise</code>~~
+    * [.getGlobalPlayerStats(accountId)](#FortniteAPI+getGlobalPlayerStats) ⇒ <code>Promise</code>
+    * [.getPlayerRecentMatches(accountId)](#FortniteAPI+getPlayerRecentMatches) ⇒ <code>Promise</code>
+    * [.getNews([mode], [options])](#FortniteAPI+getNews) ⇒ <code>Promise</code>
+    * [.getBattlepassRewards([season], [options])](#FortniteAPI+getBattlepassRewards) ⇒ <code>Promise</code>
+    * [.getAchievements([options])](#FortniteAPI+getAchievements) ⇒ <code>Promise</code>
+    * [.getTournaments()](#FortniteAPI+getTournaments) ⇒ <code>Promise</code>
+    * [.getTournamentSessionDetails(windowId, [page])](#FortniteAPI+getTournamentSessionDetails) ⇒ <code>Promise</code>
+    * [.listPreviousMaps()](#FortniteAPI+listPreviousMaps) ⇒ <code>Promise</code>
+    * [.listPreviousSeasons()](#FortniteAPI+listPreviousSeasons) ⇒ <code>Promise</code>
+    * [.listCurrentPOI([options])](#FortniteAPI+listCurrentPOI) ⇒ <code>Promise</code>
+    * [.getStatus()](#FortniteAPI+getStatus) ⇒ <code>Promise</code>
+    * [.listCurrentGameModes([options])](#FortniteAPI+listCurrentGameModes) ⇒ <code>Promise</code>
+    * [.getAccountIdByUsername(username, [options])](#FortniteAPI+getAccountIdByUsername) ⇒ <code>Promise</code>
+    * [.getUserById(id)](#FortniteAPI+getUserById) ⇒ <code>Promise</code>
+    * [.listUsersById([ids])](#FortniteAPI+listUsersById) ⇒ <code>Promise</code>
+    * [.getBundles([options])](#FortniteAPI+getBundles) ⇒ <code>Promise</code>
+    * [.listLoot([options])](#FortniteAPI+listLoot) ⇒ <code>Promise</code>
+    * [.getLootDetails(id, [options])](#FortniteAPI+getLootDetails) ⇒ <code>Promise</code>
 
 <a name="new_FortniteAPI_new"></a>
 
@@ -48,13 +64,13 @@ constructor()
 
 | Param | Type |
 | --- | --- |
-| credentials | <code>\*</code> | 
-| [config] | <code>\*</code> | 
+| credentials | <code>String</code> | 
+| [config] | <code>Object</code> | 
 | [config.defaultLanguage] | <code>String</code> | 
 
 <a name="FortniteAPI+request"></a>
 
-### fortniteAPI.request(uri, [options])
+### fortniteAPI.request(uri, [options]) ⇒ <code>Promise</code>
 request()
 Use node-fetch to query API
 
@@ -68,7 +84,7 @@ Use node-fetch to query API
 
 <a name="FortniteAPI+listItems"></a>
 
-### fortniteAPI.listItems([options])
+### fortniteAPI.listItems([options]) ⇒ <code>Promise</code>
 listItems()
 List all cosmetic items: skins, backpacks, emotes, pickaxes, sprays, etc.
 
@@ -81,7 +97,7 @@ List all cosmetic items: skins, backpacks, emotes, pickaxes, sprays, etc.
 
 <a name="FortniteAPI+listChallenges"></a>
 
-### fortniteAPI.listChallenges([season], [options])
+### fortniteAPI.listChallenges([season], [options]) ⇒ <code>Promise</code>
 listChallenges()
 List all challenges as well as rewards (xp, stars, cosmetics).
 Weekly challenges/missions are available for each season under .weekly
@@ -97,7 +113,7 @@ Limited time missions are available under .limited_time
 
 <a name="FortniteAPI+listUpcomingItems"></a>
 
-### fortniteAPI.listUpcomingItems([options])
+### fortniteAPI.listUpcomingItems([options]) ⇒ <code>Promise</code>
 listUpcomingItems()
 List upcoming cosmetic items: skins, backpacks, emotes, pickaxes.
 
@@ -110,7 +126,7 @@ List upcoming cosmetic items: skins, backpacks, emotes, pickaxes.
 
 <a name="FortniteAPI+getItemDetails"></a>
 
-### fortniteAPI.getItemDetails(itemId, [options])
+### fortniteAPI.getItemDetails(itemId, [options]) ⇒ <code>Promise</code>
 getItemDetails()
 Get all available details about an item.
 The ID can be found from the full list of items.
@@ -125,7 +141,7 @@ The ID can be found from the full list of items.
 
 <a name="FortniteAPI+getDailyShop"></a>
 
-### fortniteAPI.getDailyShop([options])
+### fortniteAPI.getDailyShop([options]) ⇒ <code>Promise</code>
 getDailyShop()
 List all items currently in the shop
 
@@ -138,14 +154,16 @@ List all items currently in the shop
 
 <a name="FortniteAPI+getShopVotingOptions"></a>
 
-### fortniteAPI.getShopVotingOptions()
+### fortniteAPI.getShopVotingOptions() ⇒ <code>Promise</code>
 getShopVotingOptions()
 Get options to vote for the next community shop item
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 <a name="FortniteAPI+searchAccountId"></a>
 
-### fortniteAPI.searchAccountId(username, [options])
+### ~~fortniteAPI.searchAccountId(username, [options]) ⇒ <code>Promise</code>~~
+***Deprecated***
+
 searchAccountId()
 Search an account ID using a player name
 
@@ -160,7 +178,7 @@ Search an account ID using a player name
 
 <a name="FortniteAPI+getGlobalPlayerStats"></a>
 
-### fortniteAPI.getGlobalPlayerStats(accountId)
+### fortniteAPI.getGlobalPlayerStats(accountId) ⇒ <code>Promise</code>
 getGlobalPlayerStats()
 Get player stats, with a breakdown per platform used (mouse & keyboard, gamepad, touch)
 
@@ -172,7 +190,7 @@ Get player stats, with a breakdown per platform used (mouse & keyboard, gamepad,
 
 <a name="FortniteAPI+getPlayerRecentMatches"></a>
 
-### fortniteAPI.getPlayerRecentMatches(accountId)
+### fortniteAPI.getPlayerRecentMatches(accountId) ⇒ <code>Promise</code>
 getPlayerRecentMatches()
 List the last 25 games for a player. Some games can be grouped.
 If it's the first time you search this user, the matches list will be empty.
@@ -185,7 +203,7 @@ If it's the first time you search this user, the matches list will be empty.
 
 <a name="FortniteAPI+getNews"></a>
 
-### fortniteAPI.getNews([mode], [options])
+### fortniteAPI.getNews([mode], [options]) ⇒ <code>Promise</code>
 getNews()
 Lists the current news in Fortnite Battle Royale or Save The World
 
@@ -199,7 +217,7 @@ Lists the current news in Fortnite Battle Royale or Save The World
 
 <a name="FortniteAPI+getBattlepassRewards"></a>
 
-### fortniteAPI.getBattlepassRewards([season], [options])
+### fortniteAPI.getBattlepassRewards([season], [options]) ⇒ <code>Promise</code>
 getBattlepassRewards()
 Get the list of rewards given in the Battle Pass for each season
 
@@ -213,7 +231,7 @@ Get the list of rewards given in the Battle Pass for each season
 
 <a name="FortniteAPI+getAchievements"></a>
 
-### fortniteAPI.getAchievements([options])
+### fortniteAPI.getAchievements([options]) ⇒ <code>Promise</code>
 getAchievements()
 Get the list of achievements
 
@@ -226,14 +244,14 @@ Get the list of achievements
 
 <a name="FortniteAPI+getTournaments"></a>
 
-### fortniteAPI.getTournaments()
+### fortniteAPI.getTournaments() ⇒ <code>Promise</code>
 getTournaments
 Get the list of tournaments (beta)
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 <a name="FortniteAPI+getTournamentSessionDetails"></a>
 
-### fortniteAPI.getTournamentSessionDetails(windowId, [page])
+### fortniteAPI.getTournamentSessionDetails(windowId, [page]) ⇒ <code>Promise</code>
 getTournamentSessionDetails()
 Get a tournament session details: rules, payout, results (beta)
 
@@ -246,43 +264,54 @@ Get a tournament session details: rules, payout, results (beta)
 
 <a name="FortniteAPI+listPreviousMaps"></a>
 
-### fortniteAPI.listPreviousMaps()
+### fortniteAPI.listPreviousMaps() ⇒ <code>Promise</code>
 listPreviousMaps()
 Get the list of links to the different maps
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 <a name="FortniteAPI+listPreviousSeasons"></a>
 
-### fortniteAPI.listPreviousSeasons()
+### fortniteAPI.listPreviousSeasons() ⇒ <code>Promise</code>
 listPreviousSeasons()
 List all the season dates and patch versions associated.
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
 <a name="FortniteAPI+listCurrentPOI"></a>
 
-### fortniteAPI.listCurrentPOI()
+### fortniteAPI.listCurrentPOI([options]) ⇒ <code>Promise</code>
 listCurrentPOI()
 Get the current games points of interest
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [options] | <code>Object</code> |  |
+| [options.lang] | <code>String</code> | en, ar, de, es, es-419, fr, it, ja, ko, pl, pt-BR, ru, tr |
+
 <a name="FortniteAPI+getStatus"></a>
 
-### fortniteAPI.getStatus()
+### fortniteAPI.getStatus() ⇒ <code>Promise</code>
 getStatus()
 Get the Fortnite server status
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
-<a name="fetch"></a>
-
 <a name="FortniteAPI+listCurrentGameModes"></a>
-### fortniteAPI.listCurrentGameModes()
+
+### fortniteAPI.listCurrentGameModes([options]) ⇒ <code>Promise</code>
 listCurrentGameModes()
 List the current game modes
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [options] | <code>Object</code> |  |
+| [options.lang] | <code>String</code> | en, ar, de, es, es-419, fr, it, ja, ko, pl, pt-BR, ru, tr |
+
 <a name="FortniteAPI+getAccountIdByUsername"></a>
 
-### fortniteAPI.getAccountIdByUsername(username, [options])
+### fortniteAPI.getAccountIdByUsername(username, [options]) ⇒ <code>Promise</code>
 getAccountIdByUsername()
 Get an account ID using a player name
 
@@ -297,7 +326,7 @@ Get an account ID using a player name
 
 <a name="FortniteAPI+getUserById"></a>
 
-### fortniteAPI.getUserById(id)
+### fortniteAPI.getUserById(id) ⇒ <code>Promise</code>
 getUserById()
 Get a user account name by their Fortnite ID
 
@@ -309,7 +338,7 @@ Get a user account name by their Fortnite ID
 
 <a name="FortniteAPI+listUsersById"></a>
 
-### fortniteAPI.listUsersById([ids])
+### fortniteAPI.listUsersById([ids]) ⇒ <code>Promise</code>
 listUsersById()
 List user accounts by a list of ids
 
@@ -319,4 +348,52 @@ List user accounts by a list of ids
 | --- | --- | --- |
 | [ids] | <code>Array.&lt;String&gt;</code> | <code>[]</code> | 
 
+<a name="FortniteAPI+getBundles"></a>
+
+### fortniteAPI.getBundles([options]) ⇒ <code>Promise</code>
+getBundles()
+List recent bundles
+
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+**Premium**:   
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [options] | <code>Object</code> |  |
+| [options.lang] | <code>String</code> | en, de, es, fr, it, ja |
+
+<a name="FortniteAPI+listLoot"></a>
+
+### fortniteAPI.listLoot([options]) ⇒ <code>Promise</code>
+listLoot()
+List all loot/weapons in the game with their basic stats
+
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [options] | <code>Object</code> |  |
+| [options.lang] | <code>String</code> | en, ar, de, es, es-419, fr, it, ja, ko, pl, pt-BR, ru, tr |
+
+<a name="FortniteAPI+getLootDetails"></a>
+
+### fortniteAPI.getLootDetails(id, [options]) ⇒ <code>Promise</code>
+getLootDetails()
+Get all stats for a specific loot/weapon item
+
+**Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)  
+**Premium**:   
+
+| Param | Type | Description |
+| --- | --- | --- |
+| id | <code>String</code> | of loot item |
+| [options] | <code>Object</code> |  |
+| [options.lang] | <code>String</code> | en, ar, de, es, es-419, fr, it, ja, ko, pl, pt-BR, ru, tr |
+
 <a name="fetch"></a>
+
+## fetch
+fortnite-api.js
+Class to make requests to API
+
+**Kind**: global constant 
