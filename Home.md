@@ -15,8 +15,7 @@ This page documents the FortniteAPI class and the available methods to query the
 
 <dl>
 <dt><a href="#fetch">fetch</a></dt>
-<dd><p>fortnite-api.js
-Class to make requests to API</p>
+<dd><p>node-fetch npm module</p>
 </dd>
 </dl>
 
@@ -394,6 +393,6 @@ Get all stats for a specific loot/weapon item
 
 ## fetch
 fortnite-api.js
-Class to make requests to API
+node-fetch npm module
 
 **Kind**: global constant 
