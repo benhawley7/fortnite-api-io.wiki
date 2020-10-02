@@ -3,6 +3,8 @@ Welcome to the fortnite-api-io wiki!
 
 This page documents the FortniteAPI class and the available methods to query the API!
 
+Docs generated with: https://www.npmjs.com/package/jsdoc-to-markdown
+
 ## Classes
 
 <dl>
