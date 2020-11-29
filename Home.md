@@ -13,15 +13,6 @@ Docs generated with: https://www.npmjs.com/package/jsdoc-to-markdown
 </dd>
 </dl>
 
-## Constants
-
-<dl>
-<dt><a href="#fetch">fetch</a></dt>
-<dd><p>fortnite-api.js
-Class to make requests to API</p>
-</dd>
-</dl>
-
 <a name="FortniteAPI"></a>
 
 ## FortniteAPI
@@ -519,9 +510,3 @@ Note: not all radios are available in all languages
 Lists rarities and their associated colors
 
 **Kind**: instance method of [<code>FortniteAPI</code>](#FortniteAPI)
-<a name="fetch"></a>
-
-## fetch
-Class to make requests to API
-
-**Kind**: global constant
